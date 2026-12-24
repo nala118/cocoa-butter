@@ -1,0 +1,33 @@
+/* ... keep all v14 CSS from previous version, and APPEND these new rules at the bottom ... */
+
+/* Reply box on Yaz's colorist post */
+.reply-box{display:flex;gap:8px;margin-top:10px}
+.reply-box input{flex:1;font-family:"Trebuchet MS",sans-serif;font-size:.84rem;color:var(--text);
+  background:#1a0b2e;border:2px solid #7b2ff7;padding:6px 10px;border-radius:8px;outline:none}
+.reply-box input:focus{border-color:var(--gold)}
+.reply-box button{font-family:inherit;font-size:.78rem;font-weight:700;color:#fff;
+  background:linear-gradient(180deg,#b06bff,#7b2ff7);border:2px solid;
+  border-color:#e9d5ff #4a1d8a #4a1d8a #e9d5ff;padding:6px 12px;cursor:pointer}
+.reply-thread{margin-top:10px;padding-top:10px;border-top:1px dashed #3d1e6e}
+.reply-item{background:#1a0b2e;border-left:3px solid var(--bar2);padding:8px 10px;margin-bottom:6px}
+.reply-item .cwho{font-weight:700;color:var(--gold);font-size:.8rem}
+.reply-item .cbody{font-size:.82rem;color:#e9d5ff;line-height:1.45;margin-top:2px}
+
+/* Alien contact ending */
+.alien-ending{background:#000;border:3px solid #7bd88f;padding:30px;text-align:center;
+  box-shadow:0 0 60px rgba(123,216,143,.5)}
+.alien-ending h2{font-family:"Arial Black",Impact,sans-serif;color:#7bd88f;font-size:1.6rem;
+  letter-spacing:2px;margin-bottom:14px;animation:alien-hum 2.4s infinite}
+@keyframes alien-hum{0%,100%{text-shadow:0 0 8px #7bd88f}50%{text-shadow:0 0 24px #7bd88f,0 0 40px #c77dff}}
+.alien-ending p{font-size:.94rem;line-height:1.7;color:#bff0c9;margin-bottom:12px;max-width:600px;
+  margin-left:auto;margin-right:0;text-align:left;font-family:"Courier New",monospace}
+.alien-face{width:180px;height:180px;margin:16px auto;position:relative}
+.alien-face canvas{width:100%;height:100%;display:block}
+.alien-ending .term{font-family:"Courier New",monospace;color:#7bd88f;font-size:.9rem;
+  text-align:left;background:#000;padding:14px;border:1px solid #7bd88f;margin-top:16px}
+.alien-ending .replay{margin-top:18px}
+.ending-card.hidden{display:none}
+.ending-card.contact{background:linear-gradient(160deg,#0a2a14,#031008);
+  border-color:#7bd88f #0d3a1c #0d3a1c #7bd88f}
+.ending-card.contact h3{background:linear-gradient(90deg,#7bd88f,#c77dff);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
